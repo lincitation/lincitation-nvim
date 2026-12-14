@@ -1,0 +1,8 @@
+return {
+    default = {
+        ROOT = { 'lua/lincitation' },
+        pattern = '%.lua$',
+        ['exclude-pattern'] = { 'init%.lua$' },
+        lua = '.luarocks/bin/nlua',
+    },
+}
