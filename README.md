@@ -24,7 +24,7 @@ Neovim client for the [lincitation](https://github.com/lincitation/lincitation) 
             '--model',
             'qwen3-8b',
             '--temperature',
-            '0',
+            '0.8',
         },
         filetypes = { 'markdown', 'text' },
         root_markers = { '.git' },
