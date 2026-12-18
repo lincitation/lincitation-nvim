@@ -1,6 +1,21 @@
-# lincitation-nvim
+<div align="center">
+<p align="center">
+  <a href="https://github.com/lincitation/lincitation-nvim/">
+    <img width="400" height="211" alt="lincitation-nvim-logo" src="https://github.com/user-attachments/assets/d823b417-a436-491f-836a-efbe3f987883" />
+  </a>
+</p>
+
+lincitation-nvim
+================
+</div>
 
 Neovim client for the [lincitation](https://github.com/lincitation/lincitation) LSP server. It registers the server through `vim.lsp.config` and adds the `:PromptLSP` command to every buffer the server attaches to.
+
+<img width="635" height="357" alt="lincitation-demo-compressed" src="https://github.com/user-attachments/assets/f43ab25e-bba8-4db4-a47d-b467662db9ab" />
+
+<br />
+
+<em>Video 1: Lincitation language server running under Neovim editor. Using Claude API with haiku 4.5 model</em>
 
 ## Requirements
 
@@ -33,6 +48,17 @@ Neovim client for the [lincitation](https://github.com/lincitation/lincitation) 
 ```
 
 `opts` is passed to `vim.lsp.config('lincitation', opts)`, so it accepts any field of `vim.lsp.Config`.
+
+> [!NOTE]
+> Neovim sends text changes to the server every 150 ms by default, every change on the current buffer will fire a new request to the inference server. To send fewer changes while typing to save tokens and CPU, increase the debounce time (in milliseconds):
+>
+> ```lua
+> vim.lsp.config('lincitation', {
+>   flags = {
+>     debounce_text_changes = 500,
+>   },
+> })
+> ```
 
 ## Usage
 
