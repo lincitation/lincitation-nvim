@@ -34,6 +34,17 @@ Neovim client for the [lincitation](https://github.com/lincitation/lincitation) 
 
 `opts` is passed to `vim.lsp.config('lincitation', opts)`, so it accepts any field of `vim.lsp.Config`.
 
+> [!NOTE]
+> Neovim sends text changes to the server every 150 ms by default, every change on the current buffer will fire a new request to the inference server. To send fewer changes while typing to save tokens and CPU, increase the debounce time (in milliseconds):
+>
+> ```lua
+> vim.lsp.config('lincitation', {
+>   flags = {
+>     debounce_text_changes = 500,
+>   },
+> })
+> ```
+
 ## Usage
 
 ```vim
