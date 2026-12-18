@@ -1,6 +1,21 @@
-# lincitation-nvim
+<div align="center">
+<p align="center">
+  <a href="https://github.com/lincitation/lincitation-nvim/">
+    <img width="400" height="211" alt="lincitation-nvim-logo" src="https://github.com/user-attachments/assets/d823b417-a436-491f-836a-efbe3f987883" />
+  </a>
+</p>
+
+lincitation-nvim
+================
+</div>
 
 Neovim client for the [lincitation](https://github.com/lincitation/lincitation) LSP server. It registers the server through `vim.lsp.config` and adds the `:PromptLSP` command to every buffer the server attaches to.
+
+<img width="635" height="357" alt="lincitation-demo-compressed" src="https://github.com/user-attachments/assets/f43ab25e-bba8-4db4-a47d-b467662db9ab" />
+
+<br />
+
+<em>Video 1: Lincitation language server running under Neovim editor. Using Claude API with haiku 4.5 model</em>
 
 ## Requirements
 
