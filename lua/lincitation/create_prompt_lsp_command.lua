@@ -2,7 +2,7 @@ local prompt_lsp = require('lincitation.prompt_lsp')
 
 local function create_prompt_lsp_command(lincitation_client, buffer)
     vim.api.nvim_buf_create_user_command(buffer, 'PromptLSP', function(user_prompt)
-        prompt_lsp(lincitation_client, buffer, user_prompt)
+        prompt_lsp(lincitation_client, user_prompt)
     end, { nargs = 1 })
 end
 
