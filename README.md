@@ -66,7 +66,7 @@ Neovim client for the [lincitation](https://github.com/lincitation/lincitation) 
 :PromptLSP Flag every typo as error.
 ```
 
-`:PromptLSP` sends the prompt through `experimental/didChangePrompt`, and the server asks Neovim to pull diagnostics again.
+`:PromptLSP` sends the prompt through `experimental/didChangePrompt` notification.
 
 ## Development
 
