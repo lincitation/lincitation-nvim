@@ -63,10 +63,10 @@ Neovim client for the [lincitation](https://github.com/lincitation/lincitation) 
 ## Usage
 
 ```vim
-:PromptLSP Flag every typo with warning severity.
+:PromptLSP Flag every typo as error.
 ```
 
-`:PromptLSP` sends the prompt through `experimental/didChangePrompt` and pulls diagnostics for the current buffer. A new prompt cancels the pending diagnostics request of that buffer.
+`:PromptLSP` sends the prompt through `experimental/didChangePrompt` notification.
 
 ## Development
 
